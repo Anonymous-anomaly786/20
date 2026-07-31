@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>3 FIVE 1 | Coventry</title>
+
+https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f0f0f;
+font-family:'Inter',sans-serif;
+color:white;
+overflow-x:hidden;
+}
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.75);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-family:'Bebas Neue',sans-serif;
+font-size:2.5rem;
+letter-spacing:4px;
+color:#ff9e00;
+}
+
+.nav-links{
+display:flex;
+gap:12px;
+}
+
+.btn{
+background:#e85d04;
+padding:12px 24px;
+border:none;
+border-radius:40px;
+color:white;
+font-weight:600;
+cursor:pointer;
+text-decoration:none;
+transition:.3s;
+box-shadow:0 0 25px rgba(232,93,4,.2);
+}
+
+.btn:hover{
+transform:translateY(-3px);
+background:#ff7a1a;
+}
+
+.secondary{
+background:transparent;
+border:2px solid white;
+box-shadow:none;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:
+radial-gradient(circle at top,
+#2d1200 0%,
+#161616 45%,
+#0f0f0f 100%);
+}
+
+.hero-content{
+max-width:900px;
+}
+
+.hero h1{
+font-family:'Bebas Neue',sans-serif;
+font-size:7rem;
+line-height:1;
+letter-spacing:4px;
+}
+
+.premium-line{
+width:120px;
+height:4px;
+background:#e85d04;
+margin:25px auto;
+border-radius:20px;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+font-size:1.2rem;
+line-height:1.8;
+color:#d0d0d0;
+}
+
+.hero-buttons{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+margin-top:35px;
+}
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+font-family:'Bebas Neue',sans-serif;
+font-size:4rem;
+letter-spacing:2px;
+text-align:center;
+margin-bottom:40px;
+}
+
+.about{
+max-width:850px;
+margin:auto;
+text-align:center;
+font-size:1.1rem;
+line-height:2;
+color:#d4d4d4;
+}
+
+.location{
+text-align:center;
+}
+
+.location p{
+font-size:1.1rem;
+line-height:1.8;
+}
+
+.cta-section{
+background:#171717;
+text-align:center;
+padding:120px 20px;
+}
+
+.cta-section h2{
+font-family:'Bebas Neue',sans-serif;
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.cta-section p{
+color:#ccc;
+margin-bottom:30px;
+}
+
+footer{
+background:black;
+padding:40px;
+text-align:center;
+color:#999;
+}
+
+/* Secondary Pages */
+
+#menuPage,
+#managerPage{
+display:none;
+min-height:100vh;
+background:#111;
+padding-top:100px;
+}
+
+.page-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+}
+
+.page-frame{
+width:100%;
+height:85vh;
+border:none;
+}
+
+.manager-container{
+max-width:900px;
+margin:auto;
+padding:40px 20px 80px;
+text-align:center;
+}
+
+.manager-placeholder{
+width:300px;
+height:300px;
+margin:0 auto 40px;
+border-radius:20px;
+border:2px dashed #666;
+display:flex;
+justify-content:center;
+align-items:center;
+color:#999;
+font-size:1rem;
+}
+
+.manager-text{
+font-size:1.1rem;
+line-height:2;
+color:#d4d4d4;
+}
+
+.manager-name{
+display:block;
+margin-top:30px;
+font-size:1.3rem;
+font-weight:bold;
+color:#ff9e00;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:4rem;
+}
+
+.section-title{
+font-size:3rem;
+}
+
+.hero-buttons{
+flex-direction:column;
+}
+
+.nav-links{
+display:none;
+}
+
+.page-header{
+flex-direction:column;
+gap:20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HOME PAGE -->
+
+<div id="homePage">
+
+<nav>
+
+<div class="logo">
+3 FIVE 1
+</div>
+
+<div class="nav-links">
+
+<button class="btn" onclick="openMenu()">
+Menu
+</button>
+
+<button class="btn secondary" onclick="scrollToVisit()">
+Visit Us
+</button>
+
+<button class="btn" onclick="openManager()">
+Manager
+</button>
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+NOT YOUR AVERAGE CURRY HOUSE
+</h1>
+
+<div class="premium-line"></div>
+
+<p>
+Experience authentic Pakistani flavours, signature grills,
+sharing platters and unforgettable dining in the heart of Coventry.
+</p>
+
+<div class="hero-buttons">
+
+<button class="btn" onclick="scrollToAbout()">
+Enter Experience
+</button>
+
+<button class="btn secondary" onclick="openMenu()">
+View Menu
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">
+Our Story
+</h2>
+
+<div class="about">
+
+<p>
+Welcome to 3 Five 1, where authentic Pakistani flavours meet modern dining.
+From expertly prepared grills to rich traditional favourites, every dish is
+crafted with passion, quality ingredients and a commitment to bringing people
+together through unforgettable food.
+</p>
+
+</div>
+
+</section>
+
+<section id="visit" class="location">
+
+<h2 class="section-title">
+Visit Us
+</h2>
+
+<p>
+351 Stoney Stanton Road<br>
+Coventry<br>
+CV6 5DS
+</p>
+
+</section>
+
+<section class="cta-section">
+
+<h2>
+READY FOR YOUR NEXT MEAL?
+</h2>
+
+<p>
+Explore our menu, meet our team and stay connected with us.
+</p>
+
+<div class="hero-buttons">
+
+<button class="btn" onclick="openMenu()">
+Explore The Menu
+</button>
+
+<a href="https://www.tiktok.com/@3five1"
+target="_blank"
+class="btn secondary">
+Check Our TikTok Page
+</a>
+
+<button class="btn" onclick="openManager()">
+Meet Our Manager
+</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>3 FIVE 1 RESTAURANT</h3>
+
+<p>
+Coventry • Pakistani Street Food • Family Dining
+</p>
+
+</footer>
+
+</div>
+
+<!-- MENU PAGE -->
+
+<div id="menuPage">
+
+<div class="page-header">
+
+<h2>
+3 Five 1 Menu
+</h2>
+
+<button class="btn" onclick="closeMenu()">
+Back To Website
+</button>
+
+</div>
+
+<iframe
+class="page-frame"
+src="https://menu.menuflow.com/900000306">
+</iframe>
+
+</div>
+
+<!-- MANAGER PAGE -->
+
+<div id="managerPage">
+
+<div class="page-header">
+
+<h2>
+Meet Our Manager
+</h2>
+
+<button class="btn" onclick="closeManager()">
+Back To Website
+</button>
+
+</div>
+
+<div class="manager-container">
+
+    .png" alt="Restaurant Manager" class="manager-img">
+
+    <p class="manager-text">
+
+    Meet our restaurant manager - the friendly face behind the exceptional service.
+
+    <br><br>
+
+    With outstanding people skills, a natural talent for making every guest feel welcome, and a passion for creating memorable dining experiences, he keeps everything running smoothly.
+
+    <br><br>
+
+    Originally from Afghanistan and now an honorary Pakistani, he brings warmth, dedication, and a great sense of humor to the team.
+
+    <br><br>
+
+    Known for his charm, professionalism, and attention to detail, he's committed to ensuring every customer leaves with a smile.
+
+    <br><br>
+
+    Simply put, he's the heart of the restaurant and someone we're proud to have leading our team.
+
+    <span class="manager-name">
+    The greatest manager to ever exist - Emal Askarzadah
+    </span>
+
+    </p>
+
+</div>
+
+</div>
+
+<script>
+
+function openMenu(){
+
+document.getElementById("homePage").style.display="none";
+document.getElementById("managerPage").style.display="none";
+document.getElementById("menuPage").style.display="block";
+
+window.scrollTo(0,0);
+
+}
+
+function closeMenu(){
+
+document.getElementById("menuPage").style.display="none";
+document.getElementById("homePage").style.display="block";
+
+window.scrollTo(0,0);
+
+}
+
+function openManager(){
+
+document.getElementById("homePage").style.display="none";
+document.getElementById("menuPage").style.display="none";
+document.getElementById("managerPage").style.display="block";
+
+window.scrollTo(0,0);
+
+}
+
+function closeManager(){
+
+document.getElementById("managerPage").style.display="none";
+document.getElementById("homePage").style.display="block";
+
+window.scrollTo(0,0);
+
+}
+
+function scrollToAbout(){
+
+document.getElementById("about").scrollIntoView({
+behavior:'smooth'
+});
+
+}
+
+function scrollToVisit(){
+
+document.getElementById("visit").scrollIntoView({
+behavior:'smooth'
+});
+
+}
+
+</script>
+
+</body>
+</html>
